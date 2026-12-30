@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pairshift"
+version = "1.0.0"
+description = "Find CSV record pairs joined only because pandas inferred their key types"
+authors = [{name = "Abdallah Mosulhy"}]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2,<4"]
+keywords = ["csv", "pandas", "merge", "data-quality", "etl"]
+
+[project.urls]
+Repository = "https://github.com/abdallah-mosulhy/pairshift"
+Issues = "https://github.com/abdallah-mosulhy/pairshift/issues"
+
+[project.scripts]
+pairshift = "pairshift:main"
+
+[tool.setuptools]
+py-modules = ["pairshift"]
