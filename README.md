@@ -1,6 +1,10 @@
-# Pairshift
+# Pairshift · Pandas CSV join key diagnostics
 
 [العربية](README_AR.md) · [Try the two example CSVs](#try-it) · [Preserve IDs in Python](#keep-id-columns-literal)
+
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#pairshift) · [Downloads](https://github.com/abdallah-mosulhy/pairshift/releases/latest) · No sign-in
+
+[![0012 and 12 → Infer both as numbers → New join match](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#pairshift)
 
 **Which rows would pandas join only because it converted your IDs?** Pairshift compares two ways of reading the same CSV files. It counts changed record pairs and points you to examples, without generating the joined table.
 
@@ -90,3 +94,8 @@ Inputs and key groups must fit in memory. A group with 20,000 left rows and 30,0
 Run `python -m unittest`. Tests compare record identities against real pandas merges on 70 seeded pairs of small tables. They also exercise the 600-million-pair case, redaction, alternate key names, quoted newlines and literal-key loading.
 
 [MIT license](LICENSE)
+
+## Related tools
+
+- [CSV Witness](https://github.com/abdallah-mosulhy/duckdb-csv-witness) — See which records DuckDB skipped and which values changed.
+- [Parquet Heads](https://github.com/abdallah-mosulhy/parquet-heads) — See which columns disappear when the first input file changes.
